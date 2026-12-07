@@ -1,5 +1,7 @@
 # State-dependent signal flow hierarchy in the human cerebral cortex
 
+**Python toolbox:** to estimate iEC and the signal flow hierarchy from your own fMRI data, use [integrated-ec](https://github.com/youngwisely/integrated-ec) ([interactive introduction](https://youngwisely.github.io/integrated-ec/)).
+
 Code and data for:
 
 Oh Y, Ann Y, Lee J-J, Ito T, Froudist-Walsh S, Paquola C, Milham M, Spreng RN, Margulies D, Bernhardt B, Woo C-W, Hong S-J. **State-dependent signal flow hierarchy in the human cerebral cortex.** *Nature Neuroscience* (2026). https://doi.org/10.1038/s41593-026-02389-8
